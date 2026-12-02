@@ -1,0 +1,74 @@
+.section { padding: 128px 0 96px; }
+.grille {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
+  gap: 64px;
+  align-items: start;
+}
+.entete { position: sticky; top: 132px; }
+.titre {
+  font-family: var(--titre);
+  font-weight: 700;
+  font-size: clamp(34px, 4vw, 52px);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+.intro { margin-top: 18px; font-size: 18px; color: var(--texte-doux); max-width: 40ch; }
+.legende { display: flex; align-items: center; gap: 10px; margin-top: 28px; font-size: 14px; color: var(--texte-doux); }
+.puceFormation, .puceExperience { width: 10px; height: 10px; border-radius: 50%; }
+.puceFormation { background: var(--lavande); }
+.puceExperience { background: var(--peche); margin-left: 16px; }
+
+.frise { position: relative; padding-left: 40px; }
+.liste { margin: 0; padding: 0; list-style: none; display: grid; gap: 28px; }
+.rail { position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--trait); border-radius: 2px; }
+.remplissage {
+  position: absolute;
+  inset: 0;
+  transform-origin: top;
+  background: linear-gradient(180deg, var(--lavande), var(--peche));
+  border-radius: 2px;
+}
+
+.etape { position: relative; }
+.jalon {
+  position: absolute;
+  left: -40px;
+  top: 6px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--nuit);
+  border: 2px solid var(--peche);
+}
+.etape[data-type='formation'] .jalon { border-color: var(--lavande); }
+.periode {
+  font-family: var(--titre);
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--peche);
+}
+.etape[data-type='formation'] .periode { color: var(--lavande); }
+.bloc { margin-top: 8px; padding: 22px 26px; border-radius: 18px; background: var(--anthracite); border: 1px solid var(--trait); }
+.nom { font-family: var(--titre); font-weight: 700; font-size: 22px; line-height: 1.25; }
+.lieu { margin-top: 4px; font-size: 15px; color: var(--texte-doux); }
+.points { margin-top: 14px; display: grid; gap: 8px; font-size: 15.5px; line-height: 1.55; }
+.points li { position: relative; padding-left: 18px; }
+.points li::before { content: ''; position: absolute; left: 0; top: 0.7em; width: 8px; height: 1.5px; background: var(--texte-doux); }
+
+.majeur .bloc {
+  padding: 30px 32px;
+  border-color: color-mix(in srgb, var(--lavande) 55%, transparent);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--lavande) 14%, var(--anthracite)), var(--anthracite) 60%);
+}
+.majeur .nom { font-size: clamp(24px, 2.4vw, 30px); color: var(--lavande); }
+.majeur .jalon { width: 20px; height: 20px; left: -42px; background: var(--lavande); box-shadow: 0 0 0 6px color-mix(in srgb, var(--lavande) 22%, transparent); }
+
+@media (max-width: 900px) {
+  .grille { grid-template-columns: 1fr; gap: 40px; }
+  .entete { position: static; }
+  .frise { padding-left: 32px; }
+  .jalon { left: -32px; }
+  .majeur .jalon { left: -34px; }
+  .bloc { padding: 18px 20px; }
+}

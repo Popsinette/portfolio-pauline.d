@@ -6,9 +6,10 @@ import s from './Expertises.module.css';
 interface Props {
   selected: UniversKey;
   onSelect: (k: UniversKey) => void;
+  onVoir: (k: UniversKey) => void;
 }
 
-export default function Expertises({ selected, onSelect }: Props) {
+export default function Expertises({ selected, onSelect, onVoir }: Props) {
   const u = univers.find((x) => x.key === selected)!;
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
 
@@ -82,7 +83,7 @@ export default function Expertises({ selected, onSelect }: Props) {
               <ul className={s.sujets}>
                 {u.subjects.map((sujet) => <li key={sujet}>{sujet}</li>)}
               </ul>
-              <a href="#realisations" className={s.lien}>Voir les réalisations liées</a>
+              <a href="#realisations" className={s.lien} onClick={(e) => { e.preventDefault(); onVoir(u.key); }}>Voir les réalisations liées</a>
             </motion.div>
           </AnimatePresence>
 

@@ -29,6 +29,7 @@ export function Monogramme({ className }: { className?: string }) {
 export default function Header() {
   const [actif, setActif] = useState('accueil');
   const [defile, setDefile] = useState(false);
+  const [menu, setMenu] = useState(false);
   const [clair, setClair] = useState(() => {
     try { return localStorage.getItem('theme') === 'clair'; } catch { return false; }
   });
@@ -77,11 +78,24 @@ export default function Header() {
           </ul>
         </nav>
         <a href="#contact" className={s.contact}><Mail width={18} height={18} />Me contacter</a>
+        <button type="button" className={s.burger} aria-expanded={menu} aria-controls="menu-mobile"
+          aria-label={menu ? 'Fermer le menu' : 'Ouvrir le menu'} onClick={() => setMenu((m) => !m)}>
+          <span /><span />
+        </button>
         <button type="button" className={s.theme} onClick={() => setClair((c) => !c)}
           aria-label={clair ? 'Passer au thème sombre' : 'Passer au thème clair'}>
           {clair ? <Lune /> : <Soleil />}
         </button>
       </div>
+      {menu && (
+        <nav id="menu-mobile" aria-label="Navigation mobile" className={s.menuMobile}>
+          <ul>
+            {LIENS.map((l) => (
+              <li key={l.id}><a href={`#${l.id}`} onClick={() => setMenu(false)}>{l.label}</a></li>
+            ))}
+          </ul>
+        </nav>
+      )}
     </header>
   );
 }
