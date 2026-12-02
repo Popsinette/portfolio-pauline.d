@@ -16,8 +16,18 @@
   color-scheme: dark;
 }
 
+[data-theme='clair'] {
+  --nuit: #F2F0F5;
+  --anthracite: #E6E2EE;
+  --anthracite-2: #DCD7E7;
+  --blanc: #22212D;
+  --texte-doux: #4F4A60;
+  --trait: rgba(34, 33, 45, 0.14);
+  color-scheme: light;
+}
+
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
 body {
   margin: 0;
   background: var(--nuit);
