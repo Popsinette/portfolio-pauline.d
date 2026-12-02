@@ -1,0 +1,44 @@
+:root {
+  --nuit: #151522;
+  --anthracite: #22212D;
+  --anthracite-2: #2B2A38;
+  --lavande: #BFA8DE;
+  --peche: #F0A18D;
+  --bleugris: #929FBD;
+  --sauge: #B7C7BD;
+  --blanc: #F2F0F5;
+  --texte-doux: #BDB8CC;
+  --trait: rgba(242, 240, 245, 0.12);
+  --titre: 'Manrope Variable', system-ui, sans-serif;
+  --corps: 'Inter Variable', system-ui, sans-serif;
+  --largeur: 1240px;
+  --marge: clamp(20px, 4vw, 48px);
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body {
+  margin: 0;
+  background: var(--nuit);
+  color: var(--blanc);
+  font-family: var(--corps);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--lavande); outline-offset: 4px; border-radius: 6px; }
+
+.conteneur { max-width: var(--largeur); margin: 0 auto; padding: 0 var(--marge); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.lien-evitement { position: absolute; left: -999px; top: 12px; z-index: 100; background: var(--blanc); color: var(--nuit); padding: 10px 16px; border-radius: 8px; }
+.lien-evitement:focus { left: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

@@ -1,0 +1,181 @@
+.hero {
+  position: relative;
+  padding: 40px 0 72px;
+  overflow: hidden;
+}
+.grille {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 32px;
+  align-items: center;
+  min-height: calc(100svh - 76px - 112px);
+}
+
+.texte { max-width: 560px; }
+.titrePro {
+  font-size: 15px;
+  color: var(--texte-doux);
+  margin-bottom: 22px;
+}
+.accroche {
+  font-family: var(--titre);
+  font-weight: 700;
+  font-size: clamp(36px, 4.6vw, 62px);
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.presentation {
+  margin-top: 26px;
+  font-size: 18px;
+  line-height: 1.65;
+  color: var(--texte-doux);
+  max-width: 52ch;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 36px;
+}
+.boutonPlein, .boutonLigne {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 24px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+  text-decoration: none;
+  transition: transform .2s ease, background-color .2s ease, border-color .2s ease;
+}
+.boutonPlein { background: var(--lavande); color: var(--nuit); }
+.boutonPlein:hover { background: #CDBAE8; transform: translateY(-1px); }
+.boutonLigne { border: 1px solid rgba(242, 240, 245, 0.35); }
+.boutonLigne:hover { border-color: var(--blanc); transform: translateY(-1px); }
+
+/* Scène */
+.scene {
+  position: relative;
+  height: 600px;
+}
+.halo {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: 520px;
+  height: 520px;
+  transform: translate(-50%, -50%);
+  opacity: 0.22;
+  pointer-events: none;
+}
+.orbite {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 22%;
+  width: 100%;
+  height: auto;
+  transform: rotate(-9deg);
+  pointer-events: none;
+}
+.orbite ellipse { fill: none; stroke: rgba(242, 240, 245, 0.16); stroke-width: 1.2; }
+.orbite .orbiteInterne { stroke-dasharray: 2 8; stroke: rgba(242, 240, 245, 0.12); }
+
+.bureau {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: min(420px, 80%);
+  height: 168px;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, var(--anthracite-2) 0%, var(--anthracite) 40%, rgba(21, 21, 34, 0) 100%);
+  border-radius: 8px 8px 0 0;
+  border-top: 2px solid rgba(191, 168, 222, 0.35);
+}
+.ombre {
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 300px;
+  height: 18px;
+  transform: translateX(-50%);
+  background: radial-gradient(closest-side, rgba(0, 0, 0, 0.5), transparent);
+}
+.personnage {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  height: 92%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  pointer-events: none;
+}
+.personnage img {
+  width: auto;
+  max-width: none;
+  filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.35));
+}
+
+/* Badges des univers */
+.badge {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 18px 8px 8px;
+  border-radius: 999px;
+  background: var(--anthracite);
+  border: 1px solid var(--trait);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color .25s ease, background-color .25s ease, box-shadow .25s ease;
+}
+.badge:hover, .badgeActif {
+  border-color: var(--c);
+  background: var(--anthracite-2);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 14%, transparent);
+}
+.vignette {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--c);
+}
+.badgeTexte { display: flex; flex-direction: column; line-height: 1.25; }
+.badgeNom { font-family: var(--titre); font-weight: 700; font-size: 16px; }
+.badgeSujets { font-size: 13px; color: var(--texte-doux); }
+
+.p1 { left: 0; top: 9%; }
+.p2 { right: 0; top: 14%; }
+.p3 { left: -2%; top: 52%; }
+.p4 { right: -1%; top: 58%; }
+
+.legende {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -40px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--texte-doux);
+}
+
+@media (max-width: 980px) {
+  .grille { grid-template-columns: 1fr; min-height: 0; }
+  .texte { max-width: none; }
+  .scene { height: 520px; max-width: 560px; width: 100%; margin: 24px auto 0; }
+}
+@media (max-width: 560px) {
+  .scene { height: 470px; }
+  .badge { padding: 6px 12px 6px 6px; gap: 8px; }
+  .vignette { width: 38px; height: 38px; }
+  .badgeNom { font-size: 14px; }
+  .badgeSujets { display: none; }
+  .p1 { top: 4%; } .p2 { top: 10%; } .p3 { top: 46%; } .p4 { top: 54%; }
+  .bureau { height: 130px; }
+}

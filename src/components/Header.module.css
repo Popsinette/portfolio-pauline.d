@@ -1,0 +1,75 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: transparent;
+  transition: background-color .3s ease, border-color .3s ease;
+  border-bottom: 1px solid transparent;
+}
+.defile {
+  background: rgba(21, 21, 34, 0.96);
+  border-bottom-color: var(--trait);
+}
+.barre {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  height: 76px;
+}
+.marque {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+}
+.monogramme {
+  font-family: var(--titre);
+  font-weight: 800;
+  font-size: 26px;
+  color: var(--lavande);
+  line-height: 1;
+}
+.nom {
+  font-family: var(--titre);
+  font-weight: 600;
+  font-size: 18px;
+  padding-left: 14px;
+  border-left: 1px solid var(--trait);
+}
+.nav { margin-left: auto; }
+.nav ul { display: flex; gap: 6px; }
+.nav a {
+  position: relative;
+  display: block;
+  padding: 10px 14px;
+  font-size: 15px;
+  color: var(--texte-doux);
+  text-decoration: none;
+  transition: color .2s ease;
+}
+.nav a:hover, .nav a[aria-current] { color: var(--blanc); }
+.soulignement {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 2px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--lavande);
+}
+.contact {
+  padding: 10px 20px;
+  border: 1px solid rgba(242, 240, 245, 0.35);
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color .2s ease, background-color .2s ease;
+}
+.contact:hover { border-color: var(--lavande); background: rgba(191, 168, 222, 0.08); }
+
+@media (max-width: 900px) {
+  .nav { display: none; }
+  .contact { margin-left: auto; }
+  .nom { display: none; }
+}
