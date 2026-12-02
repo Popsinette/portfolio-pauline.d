@@ -69,12 +69,13 @@
   display: flex;
   align-items: center;
   gap: 24px;
-  font-size: 12.5px;
-  letter-spacing: 0.3em;
+  white-space: nowrap;
+  font-size: 12px;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--texte-doux);
 }
-.surtitre::after { content: ''; height: 1px; width: 120px; background: rgba(242, 240, 245, 0.3); }
+.surtitre::after { content: ''; height: 1px; width: clamp(0px, 6vw, 120px); background: rgba(242, 240, 245, 0.3); }
 
 .accroche { margin-top: 20px; display: flex; flex-direction: column; }
 .ligneFine {

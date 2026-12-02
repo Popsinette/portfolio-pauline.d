@@ -26,7 +26,7 @@ export interface Univers {
 export const univers: Univers[] = [
   {
     key: 'gouvernance',
-    tagline: 'Structurer et décider en confiance.',
+    tagline: 'PSSI, NIS2, RGPD.',
     tags: 'PSSI · RGPD',
     name: 'Gouvernance',
     color: 'var(--lavande)',
@@ -49,7 +49,7 @@ export const univers: Univers[] = [
   },
   {
     key: 'risques',
-    tagline: 'Anticiper et maîtriser les risques.',
+    tagline: 'EBIOS RM, audits, diagnostics.',
     tags: 'EBIOS RM',
     name: 'Risques',
     color: 'var(--peche)',
@@ -70,7 +70,7 @@ export const univers: Univers[] = [
   },
   {
     key: 'resilience',
-    tagline: 'Se préparer et rebondir.',
+    tagline: 'PCA, PRA, gestion de crise.',
     tags: 'PCA · PRA',
     name: 'Résilience',
     color: 'var(--bleugris)',
@@ -84,7 +84,7 @@ export const univers: Univers[] = [
   },
   {
     key: 'technique',
-    tagline: 'Sécuriser et innover.',
+    tagline: 'Active Directory, bastion.',
     tags: 'Supervision · AD',
     name: 'Technique',
     color: 'var(--sauge)',

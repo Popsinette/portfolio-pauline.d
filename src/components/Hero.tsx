@@ -2,7 +2,7 @@ import { useState, type ComponentType, type SVGProps } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { univers, type UniversKey } from '../content/univers';
 import penseuse from '../assets/poses/penseuse.webp';
-import { Alerte, Bouclier, Engrenage, Fleche, FlecheBas, GitHub, Lecture, LinkedIn, Mail, Pouls, Reseau } from './Icones';
+import { Alerte, Bouclier, Engrenage, Fleche, FlecheBas, GitHub, LinkedIn, Mail, Pouls, Reseau } from './Icones';
 import { CONTACT } from '../content/contact';
 import s from './Hero.module.css';
 
@@ -71,8 +71,8 @@ export default function Hero({ onOpen }: { onOpen: (k: UniversKey) => void }) {
           </motion.p>
           <motion.div className={s.actions} {...entree(0.5)}>
             <a href="#parcours" className={s.boutonPlein}><FlecheBas width={18} height={18} />Découvrir mon parcours</a>
-            <a href="#expertises" className={s.boutonLecture}>
-              <span className={s.rond}><Lecture width={16} height={16} /></span>Voir mon univers
+            <a href="#realisations" className={s.boutonLecture}>
+              <span className={s.rond}><Fleche width={16} height={16} /></span>Voir mes réalisations
             </a>
           </motion.div>
         </div>
