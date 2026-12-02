@@ -1,0 +1,224 @@
+{
+  "config": {
+    "siteUrl": "https://popsinette.github.io/portfolio-pauline.d",
+    "lang": "fr"
+  },
+  "identity": {
+    "name": "Pauline D.",
+    "eyebrow": "ingénieure cybersécurité · gouvernance, risques et conformité",
+    "headline": "Gouvernance, continuité et sécurité des systèmes d'information.",
+    "summary": "PSSI et conformité NIS2, plans de continuité et de reprise, gestion de crise, sécurisation de l'administration et des accès privilégiés.",
+    "rollingLabel": "Secteurs :",
+    "rollingWords": [
+      "santé",
+      "industrie",
+      "finance"
+    ],
+    "landmarks": [
+      "Licence informatique, master cybersécurité parcours RSSI",
+      "CDI depuis septembre 2025, après deux ans d'alternance",
+      "Plus de 20 missions client, une offre de conseil GRC conçue et déployée"
+    ],
+    "description": "Pauline D., ingénieure cybersécurité : gouvernance, risques et conformité, PSSI, NIS2, continuité d'activité, gestion de crise, tiering Active Directory."
+  },
+  "categories": [
+    {
+      "key": "gouvernance",
+      "label": "Gouvernance",
+      "color": "#DCD2FA"
+    },
+    {
+      "key": "resilience",
+      "label": "Résilience",
+      "color": "#C9EEDC"
+    },
+    {
+      "key": "evaluation",
+      "label": "Évaluation",
+      "color": "#FADCCB"
+    },
+    {
+      "key": "technique",
+      "label": "Technique",
+      "color": "#CFE4F7"
+    }
+  ],
+  "subjects": [
+    {
+      "cat": "gouvernance",
+      "title": "PSSI et trajectoire NIS2",
+      "method": "Ateliers avec les responsables, audit de la couverture documentaire, matrice de conformité, règles adaptées à une organisation multi-sites.",
+      "result": "PSSI et annexes ; écarts NIS2 cartographiés objectif par objectif ; plan d'action en trois axes présenté à la direction."
+    },
+    {
+      "cat": "gouvernance",
+      "title": "Chartes informatiques et usage de l'IA",
+      "method": "Analyse des usages réels, intégration du RGPD, du télétravail, du cloud et de l'IA, revue avec les interlocuteurs avant diffusion.",
+      "result": "Chartes adaptées à chaque organisation, complétées selon le besoin d'une politique de mots de passe ou d'une matrice des droits."
+    },
+    {
+      "cat": "gouvernance",
+      "title": "RGPD : cartographie et registre",
+      "method": "Ateliers par service : finalités, catégories de données, destinataires, durées de conservation.",
+      "result": "Cartographie des traitements, registre et actions de conformité identifiées."
+    },
+    {
+      "cat": "gouvernance",
+      "title": "Accompagnement de type RSSI externalisé",
+      "method": "Présence hebdomadaire, pilotage dans un outil GRC, référentiels distincts pour l'informatique et l'industriel, évaluation des fournisseurs.",
+      "result": "Audits centralisés pour l'ensemble des sites, tableau de bord de suivi pour le responsable SI."
+    },
+    {
+      "cat": "resilience",
+      "title": "PCA, PRA et PCRA",
+      "method": "Services critiques et dépendances, RTO/RPO, scénarios, procédures de reprise et ordre de redémarrage, annuaire de crise, test.",
+      "result": "Plans versionnés et testés ; chaque test donne lieu à un bilan et à un plan d'amélioration."
+    },
+    {
+      "cat": "resilience",
+      "title": "Réponse à incident et exercices de crise",
+      "method": "Plans de réponse à incident, conception du scénario, animation d'un exercice d'une journée, retour d'expérience.",
+      "result": "Rapport d'exercice, RETEX animé, plan d'amélioration partagé."
+    },
+    {
+      "cat": "evaluation",
+      "title": "Diagnostic de maturité GRC",
+      "method": "Entretiens et analyse documentaire ; évaluation de la gouvernance, des risques, de la conformité, de la sécurité, de la continuité et des tiers.",
+      "result": "Niveau de maturité par domaine, écarts qualifiés et priorisés, synthèse pour la direction."
+    },
+    {
+      "cat": "evaluation",
+      "title": "Analyse de risques EBIOS RM",
+      "method": "Ateliers par service : valeurs métier, actifs, dépendances, événements redoutés, modes dégradés.",
+      "result": "Analyses formalisées dans un outil GRC, priorités de continuité établies."
+    },
+    {
+      "cat": "technique",
+      "title": "Tiering Active Directory",
+      "method": "Inventaire des comptes à privilèges, analyse des pratiques d'administration, architecture cible en niveaux selon les recommandations de l'ANSSI.",
+      "result": "Diagnostic, schéma cible et feuille de route, mise en œuvre accompagnée jusqu'à finalisation."
+    },
+    {
+      "cat": "technique",
+      "title": "Bastion et accès privilégiés",
+      "method": "Cas d'usage, preuve de concept sur environnements Windows et Linux, droits par profil, traçabilité, comparaison de solutions.",
+      "result": "Démonstration fonctionnelle et feuille de route de déploiement."
+    },
+    {
+      "cat": "technique",
+      "title": "Réseau, supervision et vulnérabilités",
+      "method": "Revue de règles de filtrage, segmentation, centralisation des journaux, scans automatisés et suivi de la remédiation.",
+      "result": "Cycle complet, de la détection à la correction."
+    }
+  ],
+  "sectors": [
+    {
+      "key": "sante",
+      "name": "Santé",
+      "color": "#C9EEDC",
+      "issues": [
+        "Continuité des soins dépendante du système d'information",
+        "Données de santé et exigences de disponibilité élevées",
+        "Établissements publics et laboratoires dépendants de prestataires"
+      ],
+      "topics": [
+        "PCRA",
+        "Tiering Active Directory",
+        "PRA de laboratoire"
+      ]
+    },
+    {
+      "key": "industrie",
+      "name": "Industrie",
+      "color": "#CFE4F7",
+      "issues": [
+        "Environnements informatiques et industriels à traiter séparément",
+        "Organisations multi-sites, dépendance à l'ERP et aux fournisseurs",
+        "Entrée dans le périmètre NIS2"
+      ],
+      "topics": [
+        "PSSI et NIS2",
+        "Test de PRA",
+        "Diagnostic de maturité"
+      ]
+    },
+    {
+      "key": "public",
+      "name": "Secteur public",
+      "color": "#DCD2FA",
+      "issues": [
+        "Maturité hétérogène selon les domaines",
+        "Sécurité opérationnelle souvent plus avancée que la gestion des risques",
+        "Administration de l'annuaire à cloisonner"
+      ],
+      "topics": [
+        "Diagnostic de maturité",
+        "Tiering Active Directory"
+      ]
+    },
+    {
+      "key": "agro",
+      "name": "Agroalimentaire",
+      "color": "#FADCCB",
+      "issues": [
+        "Groupes multi-sociétés avec un SI mutualisé",
+        "Sites de production et environnements industriels",
+        "PME au socle documentaire encore léger"
+      ],
+      "topics": [
+        "RSSI externalisé",
+        "Audits IT et OT",
+        "Diagnostic de maturité"
+      ]
+    },
+    {
+      "key": "finance",
+      "name": "Finance et expertise comptable",
+      "color": "#F6E7A8",
+      "issues": [
+        "Données clients confidentielles",
+        "Usage de l'IA à encadrer",
+        "Gestion des accès et des mots de passe"
+      ],
+      "topics": [
+        "Diagnostic de maturité",
+        "Charte et annexe IA",
+        "Registre des accès",
+        "Plan de réponse à incident"
+      ]
+    },
+    {
+      "key": "orga",
+      "name": "Organisations professionnelles et associatives",
+      "color": "#E7DDF0",
+      "issues": [
+        "Données sensibles et données RH",
+        "Exigences RGPD et démarches réglementaires en cas d'incident",
+        "Arrivées et départs fréquents à sécuriser"
+      ],
+      "topics": [
+        "Exercice de crise",
+        "Cartographie RGPD",
+        "Onboarding / offboarding"
+      ]
+    }
+  ],
+  "path": [
+    {
+      "period": "2020 – 2023",
+      "title": "Licence informatique",
+      "text": "Trois ans de fondamentaux : développement, systèmes, réseaux."
+    },
+    {
+      "period": "2023 – 2025",
+      "title": "Master cybersécurité, parcours RSSI",
+      "text": "Deux ans en alternance comme RSSI : audit selon le guide d'hygiène de l'ANSSI, PSSI, PCA/PRA, réseau et vulnérabilités, pilotage d'un projet de gestion de crise sur six services critiques."
+    },
+    {
+      "period": "Depuis 2025",
+      "title": "Ingénieure cybersécurité, CDI",
+      "text": "Depuis septembre 2025 : SSI interne et conseil GRC. Conception et lancement d'une offre de conseil, plus de 20 missions client."
+    }
+  ],
+  "footer": "clients anonymisés"
+}
